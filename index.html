@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="按 12 月 4 日临床流行病学期末串讲整理的复习大纲、四格表计算练习和题库入口。">
+  <meta name="description" content="临床流行病学期末复习大纲、四格表练习、作业计算题和题库入口。">
   <meta name="color-scheme" content="light dark">
   <title>临床流行病学 · 期末学习台</title>
-  <link rel="stylesheet" href="desk.css">
+  <link rel="stylesheet" href="desk.css?v=20261207-calculations">
   <script src="desk.js" defer></script>
 </head>
 <body>
@@ -17,6 +17,7 @@
       <nav aria-label="主导航">
         <a href="#outline">复习大纲</a>
         <a href="#practice">四格表练习</a>
+        <a href="#assignment-calculations">作业计算题</a>
         <a href="https://sarkazcollegewisadel.github.io/med-imaging-exam/epi/quiz.html">阶段题库 ↗</a>
       </nav>
     </div>
@@ -35,6 +36,7 @@
         <div class="actions">
           <a class="button primary" href="#outline">打开复习大纲 <span aria-hidden="true">↓</span></a>
           <a class="button quiet" href="#practice">练四格表</a>
+          <a class="button quiet" href="#assignment-calculations">练作业计算题</a>
         </div>
       </div>
       <aside class="exam-note" aria-labelledby="opening-title">
@@ -58,6 +60,7 @@
           <a href="#designs">研究方法 <span>第 4–8 章</span></a>
           <a href="#applications">专题与循证 <span>第 10、11、14 章</span></a>
           <a href="#practice">四格表练习</a>
+          <a href="#assignment-calculations">作业计算题</a>
           <a href="#sources">资料和核对口径</a>
         </nav>
       </aside>
@@ -179,6 +182,28 @@
               <p>病例对照研究。按病例与对照追溯暴露，OR = 40 × 80 ÷ (20 × 60) ≈ 2.67。病例组的既往暴露优势约为对照组的 2.67 倍。若两组对既往暴露的记忆准确性不同，应考虑回忆偏倚。</p>
             </details>
           </details>
+        </section>
+
+        <section id="assignment-calculations" class="practice assignment" aria-labelledby="assignment-title">
+          <div class="section-heading"><h2 id="assignment-title">作业计算题</h2><span class="anchor"><time datetime="2026-12-07">12 月 7 日作业</time> · 原题第 2 题 · 10 分</span></div>
+          <h3>带状疱疹疫苗的预防效果</h3>
+          <p>某疾控中心从社区随机招募 600 名 60 岁及以上的老年人，均无带状疱疹病史且血清抗体阴性。研究者将受试者随机分组。干预组按标准程序接种新型重组带状疱疹疫苗，对照组按相同程序接种生理盐水安慰剂。</p>
+          <table class="calculator assignment-data">
+            <caption>1 年随访结果（两组均无失访）</caption>
+            <thead><tr><th scope="col">组别</th><th scope="col">随访人数</th><th scope="col">新发病例</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">干预组<span>（疫苗）</span></th><td>400</td><td>16</td></tr>
+              <tr><th scope="row">对照组<span>（安慰剂）</span></th><td>200</td><td>40</td></tr>
+            </tbody>
+          </table>
+          <p id="assignment-format">写出计算公式、代入过程和结果。百分数与比值均保留一位小数。</p>
+          <ol class="assignment-answers" aria-describedby="assignment-format">
+            <li><label for="assignment-incidence">计算干预组和对照组的发病率</label><textarea id="assignment-incidence" rows="2"></textarea></li>
+            <li><label for="assignment-rr">计算相对危险度（RR）</label><textarea id="assignment-rr" rows="2"></textarea></li>
+            <li><label for="assignment-protection">计算疫苗保护率</label><textarea id="assignment-protection" rows="2"></textarea></li>
+            <li><label for="assignment-interpretation">结合以上指标评价疫苗的预防效果</label><textarea id="assignment-interpretation" rows="2"></textarea></li>
+          </ol>
+          <p class="assignment-answer-status"><strong>参考答案与解析待确认。</strong>作业 PDF 仅提供题目。</p>
         </section>
 
         <section class="sources" id="sources" aria-labelledby="sources-title">

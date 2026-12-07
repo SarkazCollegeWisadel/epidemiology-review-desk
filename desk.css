@@ -34,8 +34,8 @@
 html { scroll-padding-top: 1.5rem; }
 body { margin: 0; color: var(--ink); background: var(--background); line-height: 1.75; }
 a { color: var(--accent); text-underline-offset: .21em; }
-button, input, select { font: inherit; }
-a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible {
+button, input, select, textarea { font: inherit; }
+a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible, textarea:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 4px;
 }
@@ -100,7 +100,7 @@ h1 em { color: var(--accent); font-style: normal; }
 .practice { padding: 1.2rem 1.4rem; background: var(--paper); border: 1px solid var(--line); border-radius: 9px; }
 #table-form { margin-top: .8rem; }
 .mode-label { font-size: .89rem; font-weight: 650; margin-right: .45rem; }
-select, input { color: var(--ink); background: var(--background); border: 1px solid var(--line); border-radius: 5px; }
+select, input, textarea { color: var(--ink); background: var(--background); border: 1px solid var(--line); border-radius: 5px; }
 select { min-height: 40px; padding: .2rem .45rem; max-width: 100%; }
 .calculator { border-collapse: collapse; width: 100%; table-layout: fixed; margin-top: .8rem; }
 .calculator caption { text-align: left; color: var(--muted); font-size: .82rem; margin-bottom: .38rem; }
@@ -116,6 +116,16 @@ select { min-height: 40px; padding: .2rem .45rem; max-width: 100%; }
 .checkpoint { margin-top: .9rem; font-size: .92rem; }
 .checkpoint summary { color: var(--accent); font-weight: 650; cursor: pointer; }
 .checkpoint p { margin-top: .4rem; }
+.assignment h3 { margin-top: .85rem; font-size: 1.07rem; line-height: 1.5; }
+.assignment-data th:first-child { width: 39%; }
+.assignment-data tbody th span { display: inline-block; }
+.assignment-data td { font-variant-numeric: tabular-nums; }
+.assignment-answers { margin-top: .85rem; }
+.assignment-answers li + li { margin-top: .7rem; }
+.assignment-answers label { font-weight: 650; font-size: .92rem; }
+.assignment-answers textarea { display: block; width: 100%; margin-top: .25rem; padding: .4rem .55rem; resize: vertical; }
+.assignment .assignment-answer-status { margin-top: .85rem; }
+.assignment-answer-status strong { color: var(--clay); }
 .sources { margin-bottom: 2.5rem; }
 .site-footer { padding-block: 1.15rem 1.7rem; border-top: 1px solid var(--line); font-size: .86rem; }
 
